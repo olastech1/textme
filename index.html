@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Drange - Text Me</title>
+    <style>
+        :root {
+            --rose-pink: #FF4D6D;
+            --bg-color: #09090b;
+            --text-color: #ffffff;
+            --card-color: #18181b;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            text-align: center;
+        }
+        h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+            background: linear-gradient(135deg, var(--rose-pink), #FF8FA3);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        p {
+            font-size: 1.2rem;
+            color: #a1a1aa;
+            margin-bottom: 40px;
+        }
+        .links {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        a {
+            display: inline-block;
+            padding: 12px 24px;
+            background-color: var(--card-color);
+            color: var(--text-color);
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: 600;
+            transition: all 0.2s;
+            border: 1px solid #27272a;
+        }
+        a:hover {
+            background-color: var(--rose-pink);
+            border-color: var(--rose-pink);
+            transform: translateY(-2px);
+        }
+        footer {
+            margin-top: 80px;
+            font-size: 0.9rem;
+            color: #52525b;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Text Me</h1>
+        <p>Beautiful messages for every moment ✨<br>Brought to you by Drange.</p>
+        
+        <div class="links">
+            <a href="privacy.html">Privacy Policy</a>
+            <a href="terms.html">Terms of Service</a>
+        </div>
+
+        <footer>
+            &copy; 2026 Drange. All rights reserved.
+        </footer>
+    </div>
+</body>
+</html>
